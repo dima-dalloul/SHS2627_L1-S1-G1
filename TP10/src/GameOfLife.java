@@ -227,5 +227,9 @@ public class GameOfLife {
             if(line != null)
                 lengthOfLine = line.length();
         }
+
+        // Close of the reading streams
+        br.close();
+        fr.close();
     }
 }
